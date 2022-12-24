@@ -1,4 +1,4 @@
-Welcome to VidTok wiki! VidTok, a TikTok clone, is a video application that allows users to publicly post short videos to be listened to and liked by others.
+Welcome to VidTok wiki! VidTok, a TikTok clone, is a video application that allows users to publicly post short videos to be listened to, liked, and commented on by others.
 
 ### 1. Hosting on Vercel
 
