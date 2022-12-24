@@ -5,6 +5,3 @@ Welcome to VidTok wiki!
 + [Background Overview](background-overview)
 + [MVP list](mvp-list)
 + [Technologies Used](technologies-used)
-+ [Sample State](sample-state)
-+ [Frontend routes](frontend-routes)
-+ [Backend routes](backend-routes)
